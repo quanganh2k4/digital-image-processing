@@ -27,7 +27,7 @@ Here is a direct example of the style transfer process using custom inputs:
 ### Experiment Batches
 Below is a broader demonstration of the style transfer outputs from my experiment batches.
 
-![Batch Results](grid_batch_1.png)
+![Batch Results Demo](result/grid_batch_1.png)
 
 * **Experiment Grids:** You can view more batch results in `grid_batch_2.png`, `grid_batch_3.png`, and `grid_batch_4.png`.
 * **Individual Outputs:** All single generated images for each content-style pair are stored in the [`result/`](result/) directory.
